@@ -4,4 +4,4 @@ APP_ALPA wiki!
 
 ******Reunião do dia 25/05/2020:****** Discutiu-se sobre o [código do MW](https://github.com/alecamar/APP_ALPA/blob/master/MW_FF_CMA.Rmd) e como deixá-lo mais efetivo para o processo de seleção de áreas prioritárias para a restauração. @Júlio e @ Patrick ficaram de levantar o quanto de APP estava degradada em CMA.
 
-******Reunião do dia 18/05/2020:****** Discutiu-se como baixar arquivos da internet através de scripts. Ao longo da semana se elaborou esse script[script baixar mapas fbds](https://github.com/alecamar/APP_ALPA/blob/master/dlMAPA_ALPA.Rmd). Definiu-se que o @Patrick iria baixar os mapas dos municípios do entorno de CMA e o Júlio iria trabalhar no MW.
+******Reunião do dia 18/05/2020:****** Discutiu-se como baixar arquivos da internet através de scripts. Ao longo da semana se elaborou esse [script baixar mapas fbds](https://github.com/alecamar/APP_ALPA/blob/master/dlMAPA_ALPA.Rmd). Definiu-se que o @Patrick iria baixar os mapas dos municípios do entorno de CMA e o Júlio iria trabalhar no MW.
